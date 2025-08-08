@@ -1,0 +1,73 @@
+@import '@fontsource/dm-sans/400.css';
+@import '@fontsource/dm-sans/500.css';
+@import '@fontsource/dm-sans/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+	.btn-primary {
+		@apply h-[52px] w-[134px] rounded-[15px] bg-primary-yellow hover:bg-primary-yellow/60 text-neutral-black transition duration-300;
+	}
+
+	.btn-secondary {
+		@apply h-[52px] rounded-[15px] border-2 border-neutral-light hover:bg-neutral-light text-neutral-black transition duration-300 px-4;
+	}
+
+	.input-field {
+		@apply h-[52px] rounded-[10px] border-2 border-neutral-black focus:border-neutral-black/80 active:border-neutral-black/80 px-4 placeholder:text-[#00000069];
+	}
+}
+
+/* @layer base {
+	body {
+		font-family: 'DM Sans', 'sans-serif';
+	}
+} */
+
+/* Question fade animation */
+.fade-enter {
+	opacity: 0;
+	transform: translateX(20px);
+}
+
+.fade-enter-active {
+	opacity: 1;
+	transform: translateX(0);
+	transition: opacity 300ms ease-in-out, transform 300ms ease-out;
+}
+
+.fade-exit {
+	opacity: 1;
+	transform: translateX(0);
+}
+
+.fade-exit-active {
+	opacity: 0;
+	transform: translateX(-20px);
+	transition: opacity 300ms ease-in-out, transform 300ms ease-out;
+}
+
+/* Question slide animation */
+.question-slide-enter {
+	opacity: 0;
+	transform: translateX(100%);
+}
+
+.question-slide-enter-active {
+	opacity: 1;
+	transform: translateX(0%);
+	transition: opacity 300ms ease-in-out, transform 300ms ease-out;
+}
+
+.question-slide-exit {
+	opacity: 1;
+	transform: translateX(0%);
+}
+
+.question-slide-exit-active {
+	opacity: 0;
+	transform: translateX(-100%);
+	transition: opacity 300ms ease-in-out, transform 300ms ease-out;
+}

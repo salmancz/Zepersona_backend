@@ -1,0 +1,11 @@
+.sidebar {
+	transition: width 0.3s ease;
+}
+
+.sidebar:hover {
+	width: 286px; /* Expanded width */
+}
+
+.sidebar img {
+	transition: width 0.3s ease;
+}
